@@ -21,6 +21,6 @@
 * [shebang-sh](https://github.com/shebang-sh)
 * [Shinichiro-tb](https://github.com/Shinichiro-tb)
 
-## 最高責任者
+## 最終責任者
 * [shebang-sh](https://github.com/shebang-sh)
 * [Shinichiro-tb](https://github.com/Shinichiro-tb)
