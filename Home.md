@@ -20,7 +20,9 @@
 ## 責任者
 * [shebang-sh](https://github.com/shebang-sh)
 * [Shinichiro-tb](https://github.com/Shinichiro-tb)
+* [i19fukuda](https://github.com/i19fukuda)
 
 ## 最終責任者
 * [shebang-sh](https://github.com/shebang-sh)
 * [Shinichiro-tb](https://github.com/Shinichiro-tb)
+* [i19fukuda](https://github.com/i19fukuda)
